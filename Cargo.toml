@@ -1,0 +1,20 @@
+[package]
+name = "employee-contact-bot"
+version = "0.1.0"
+edition = "2024"
+description = "Telegram employee contact lookup bot"
+
+[dependencies]
+axum = "0.8"
+rusqlite = "0.37"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+teloxide = { version = "0.17", default-features = false, features = ["rustls", "tracing"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal", "sync", "time"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+url = "2"
+
+[dev-dependencies]
+http-body-util = "0.1"
+tower = { version = "0.5", features = ["util"] }

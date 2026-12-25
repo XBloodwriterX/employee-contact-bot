@@ -1,0 +1,9 @@
+.git
+.gitignore
+target
+data
+docs
+skills
+README.md
+Dockerfile
+.dockerignore
